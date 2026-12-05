@@ -1,0 +1,19 @@
+{
+  "name": "vela-saas",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Vela — a revenue intelligence SaaS interface built with Vue 3 and Vite.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.11"
+  }
+}

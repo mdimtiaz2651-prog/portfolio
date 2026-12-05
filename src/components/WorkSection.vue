@@ -13,8 +13,8 @@ defineEmits(['open-case'])
         <div class="work-head-row">
           <h2 class="section-title">Proof, <em>not promises.</em></h2>
           <p class="section-intro">
-            Four products, four different constraints: commerce, research operations, revenue intelligence
-            and a private workforce platform. Each one shipped with the front end attached.
+            Five products, five different constraints: commerce, research operations, revenue intelligence,
+            a private workforce platform and an API operations console. Each one shipped with the front end attached.
           </p>
         </div>
       </div>

@@ -1219,6 +1219,65 @@ h4 {
   color: #c6ff63;
 }
 
+.browser-frame--devpulse {
+  border-color: #30373c;
+  background: #0c1013;
+}
+
+.browser-top--devpulse {
+  border-color: #30373c;
+  background: #151b20;
+}
+
+.browser-top--devpulse .browser-dots i {
+  background: #43505a;
+}
+
+.browser-top--devpulse .browser-dots i:first-child {
+  background: #f4512b;
+}
+
+.browser-top--devpulse .browser-url {
+  border-color: #35414a;
+  background: #1b2329;
+  color: #b5bdc3;
+}
+
+.browser-top--devpulse .browser-lock {
+  color: #f4512b;
+}
+
+.devpulse-stage {
+  position: relative;
+  aspect-ratio: 1.6;
+  overflow: hidden;
+  background: #111417;
+}
+
+.devpulse-shot {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top left;
+}
+
+.visual-tag--uptime {
+  top: 8%;
+  right: 4%;
+  border-color: rgba(244, 81, 43, 0.55);
+  background: rgba(17, 20, 23, 0.94);
+  color: #f4512b;
+}
+
+.visual-tag--incident {
+  bottom: 8%;
+  left: 4%;
+  border-color: rgba(233, 177, 89, 0.55);
+  background: rgba(17, 20, 23, 0.94);
+  color: #e9b159;
+}
+
 .nexdi-window {
   overflow: hidden;
   border: 1px solid #c9d8fb;

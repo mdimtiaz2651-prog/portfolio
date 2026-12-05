@@ -15,7 +15,7 @@ export const profile = {
 }
 
 export const stats = [
-  { value: '04', label: 'shipped products' },
+  { value: '05', label: 'shipped products' },
   { value: '58', label: 'tests passing' },
   { value: '100%', label: 'API-first builds' },
 ]
@@ -163,11 +163,47 @@ export const projects = [
       'Built around the daily workflow of a food operation, not a generic HR demo.',
     ],
   },
+  {
+    id: 'devpulse',
+    index: '05',
+    title: 'DevPulse',
+    subtitle: 'Monitoring that reads like a sentence.',
+    category: 'SaaS / Operations console',
+    year: '2026',
+    role: 'Solo build — product design, Vue app, SVG data viz',
+    summary:
+      'An API monitoring console with incident response, a public status page and a 90-day uptime record. Built to make an outage feel like a process rather than a panic.',
+    description:
+      'DevPulse is a frontend product study of the other half of shipping: knowing when the API is down, telling the team, and telling customers without sounding like a machine. A dark operations console shares one state with a light, customer-facing status page.',
+    stack: ['Vue 3', 'Vite', 'JavaScript', 'SVG charts', 'CSS architecture'],
+    metrics: [
+      { value: '05', label: 'screens' },
+      { value: '08', label: 'monitors' },
+      { value: '90', label: 'day record' },
+    ],
+    links: [
+      { label: 'Source preview', href: 'https://github.com/mdimtiaz2651-prog/portfolio/tree/devpulse', external: true },
+    ],
+    problem:
+      'Monitoring screens tend to be graphs without a next action; incident tools tend to be forms without context. DevPulse needed one legible path from signal to status update: what is broken, who owns it, what was said, and what customers can already see.',
+    approach: [
+      'One reactive store owns monitors, incidents, settings and every derived figure. Declaring an incident updates the affected monitor, the overall banner and the public status page from a single action — no screen can disagree with another.',
+      'The internal console uses a dark map-room palette and dense mono metadata. The public preview flips to warm paper and plain language, because customers need a sentence before they need a latency chart.',
+      'Charts are hand-built SVG: a responsive latency line with hover tooltips and 90-day uptime bars with partial-day colours. No chart dependency, no fixed-size iframe.',
+      'The shell, modals and toasts share focus handling and keyboard dismissal. At 390px the sidebar becomes a drawer and the tables become readable cards.',
+    ],
+    highlights: [
+      'Five-screen console: overview, monitors, incidents, status page and settings.',
+      'Incident creation, timeline updates and resolution propagate across the console and public page instantly.',
+      'Custom SVG latency chart and 90-day uptime bars instead of a chart library.',
+      'Production build: 48 KB gzipped JavaScript, responsive at 390px without horizontal scroll.',
+    ],
+  },
 
 ]
 
 export const labNote = {
-  index: '05',
+  index: '06',
   title: 'This portfolio',
   text: 'Vue 3, Vite, hand-written CSS. No template, no page builder, no component library pretending to be a design system.',
   meta: 'Design & build / 2026',
@@ -250,6 +286,11 @@ export const principles = [
 ]
 
 export const timeline = [
+  {
+    year: '2026',
+    title: 'DevPulse',
+    text: 'Shipped an API monitoring and incident response console with a public status page, built around one shared state.',
+  },
   {
     year: '2026',
     title: 'Vela',

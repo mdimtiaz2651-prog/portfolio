@@ -123,6 +123,31 @@ const rows = [
   </div>
 
 
+  <div v-else-if="type === 'devpulse'" class="visual visual--devpulse">
+    <div class="browser-frame browser-frame--devpulse">
+      <div class="browser-top browser-top--devpulse">
+        <span class="browser-dots"><i></i><i></i><i></i></span>
+        <span class="browser-url">devpulse.app / overview</span>
+        <span class="browser-lock">⌁</span>
+      </div>
+      <div class="devpulse-stage">
+        <img
+          class="devpulse-shot"
+          src="/work/devpulse-dashboard.png"
+          alt="DevPulse API monitoring operations console"
+          loading="lazy"
+          decoding="async"
+        />
+        <span class="visual-tag visual-tag--uptime">99.98% uptime</span>
+        <span class="visual-tag visual-tag--incident">1 incident</span>
+      </div>
+    </div>
+    <div class="visual-caption">
+      <span>05 / API operations</span>
+      <span>Vue 3 · Vite</span>
+    </div>
+  </div>
+
   <div v-else class="visual visual--phd">
     <div class="phd-window">
       <div class="phd-topbar">

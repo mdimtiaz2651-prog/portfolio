@@ -182,6 +182,7 @@ export const projects = [
       { value: '90', label: 'day record' },
     ],
     links: [
+      { label: 'Live demo', href: 'devpulse/index.html' },
       { label: 'Source preview', href: 'https://github.com/mdimtiaz2651-prog/portfolio/tree/devpulse', external: true },
     ],
     problem:

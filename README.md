@@ -2,10 +2,12 @@
 
 A single-page portfolio for Md. Imtiaz, a full-stack Laravel / Vue developer. It is built with Vue 3 and Vite, with hand-written CSS and no UI framework, template, or page builder. The visual direction is a premium white-and-blue editorial system: Instrument Serif display type, Manrope body copy, cobalt accents, and a portrait-led hero.
 
-The two case studies are real projects:
+The four case studies are real projects:
 
 - **Lumen Store** — Laravel 12 API + Vue 3 storefront with OTP authentication, cart, wishlist, checkout, and demo payment.
 - **PhD Research Tracker** — Laravel 12 API + Vue 3 client with role-scoped visibility between supervisors and researchers.
+- **Vela** — Vue 3 + Vite revenue-intelligence SaaS workspace with dashboard, accounts, pipeline, billing, automations, and demo data.
+- **Nexdi Team** — private workforce-management platform spanning a Flutter app, PHP 8 REST API, MySQL database, and admin panel.
 
 ## Run locally
 

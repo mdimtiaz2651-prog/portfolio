@@ -15,7 +15,7 @@ export const profile = {
 }
 
 export const stats = [
-  { value: '02', label: 'shipped products' },
+  { value: '04', label: 'shipped products' },
   { value: '58', label: 'tests passing' },
   { value: '100%', label: 'API-first builds' },
 ]
@@ -94,10 +94,80 @@ export const projects = [
       'API Resources keep password hashes and tokens out of every response.',
     ],
   },
+  {
+    id: 'vela',
+    index: '03',
+    title: 'Vela',
+    subtitle: 'Revenue intelligence without the noise.',
+    category: 'SaaS / Product UI',
+    year: '2026',
+    role: 'Solo build — product design, Vue app, data layer',
+    summary:
+      'A revenue workspace for teams that need the signal before the spreadsheet. Accounts, pipeline, billing, automations and a dashboard that answers where growth is actually coming from.',
+    description:
+      'Vela is a frontend product study: a complete SaaS workspace with a marketing site, demo login, dashboard, customer table, pipeline board, automation controls, billing and settings. The demo data is deterministic, so the story holds together on every visit.',
+    stack: ['Vue 3', 'Vite', 'JavaScript', 'CSS architecture', 'SVG charts'],
+    metrics: [
+      { value: '08', label: 'screens' },
+      { value: '07', label: 'commits' },
+      { value: '176', label: 'KB JS bundle' },
+    ],
+    links: [
+      { label: 'Source preview', href: 'https://github.com/mdimtiaz2651-prog/portfolio/tree/vela-saas', external: true },
+    ],
+    problem:
+      'Revenue tools tend to be either a wall of charts or a CRM with a reporting tab bolted on. Vela needed to make the commercial story legible in one pass: what changed, which accounts matter, and what needs attention next.',
+    approach: [
+      'A quiet dark visual system keeps the focus on numbers: one lime accent, serif display type for editorial moments, and monospace labels for product metadata.',
+      'Every screen shares the same shell, table, modal, badge and form primitives, so the product feels like one system rather than eight disconnected pages.',
+      'The demo store owns customers, deals, tasks and activity in one reactive layer with local persistence. Add a customer or move a deal and the dashboard updates.',
+      'Charts are hand-built SVG rather than a chart dependency, which keeps the bundle small and the visual language consistent.',
+    ],
+    highlights: [
+      'Marketing site, demo login and eight-screen application in one Vue 3 codebase.',
+      'Command palette, customer drawer, pipeline drag-and-drop and mobile navigation.',
+      'Responsive at 390px; no horizontal scroll on the core screens.',
+      'Production build: 31 modules, 176 KB JS and 75 KB CSS.',
+    ],
+  },
+  {
+    id: 'nexdi',
+    index: '04',
+    title: 'Nexdi Team',
+    subtitle: 'Workforce operations for a food business.',
+    category: 'Client work / Operations',
+    year: '2026',
+    role: 'Full-stack — Flutter app, PHP API, admin panel',
+    summary:
+      'A workforce management and intelligence platform built for Nexdi Food: staff, sites, shifts, attendance and the operational picture a manager needs without chasing a spreadsheet.',
+    description:
+      'Nexdi Team is a private client build with three surfaces: a Flutter app for the people doing the work, a PHP 8 REST API and MySQL database behind it, and an admin panel for the team running the operation.',
+    stack: ['Flutter', 'PHP 8', 'MySQL', 'REST API', 'Admin panel'],
+    metrics: [
+      { value: '03', label: 'surfaces' },
+      { value: '01', label: 'client' },
+      { value: 'RBAC', label: 'access model' },
+    ],
+    links: [],
+    problem:
+      'A growing food business ends up with attendance in one place, shift cover in a group chat, site issues in another, and no single view a manager can trust. The platform had to fit the way the team already works.',
+    approach: [
+      'A Flutter client gives staff a direct path to the work: shifts, attendance and site-level tasks without a desktop-first admin workflow.',
+      'The PHP 8 API owns the domain rules and exposes a REST contract that the app and admin panel both consume.',
+      'MySQL holds the operational record — people, sites, shifts and the events that connect them — so reporting is a query, not a reconstruction.',
+      'Role-based access keeps each surface focused on the decisions its user is actually allowed to make.',
+    ],
+    highlights: [
+      'Private client work — source and production links are intentionally not public.',
+      'Three connected surfaces: mobile app, API and admin panel.',
+      'Built around the daily workflow of a food operation, not a generic HR demo.',
+    ],
+  },
+
 ]
 
 export const labNote = {
-  index: '03',
+  index: '05',
   title: 'This portfolio',
   text: 'Vue 3, Vite, hand-written CSS. No template, no page builder, no component library pretending to be a design system.',
   meta: 'Design & build / 2026',
@@ -180,6 +250,16 @@ export const principles = [
 ]
 
 export const timeline = [
+  {
+    year: '2026',
+    title: 'Vela',
+    text: 'Designed and built a full revenue-intelligence workspace: dashboard, accounts, pipeline, billing and automations.',
+  },
+  {
+    year: '2026',
+    title: 'Nexdi Team',
+    text: 'Delivered a private workforce management platform across a Flutter app, PHP API and admin panel.',
+  },
   {
     year: '2026',
     title: 'Lumen Store',

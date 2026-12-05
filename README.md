@@ -2,6 +2,8 @@
 
 **API monitoring, incident response and a public status page in one calm operations console.**
 
+[Live demo](https://work-1-tuabtlloamufwkjc.prod-runtime.all-hands.dev/devpulse/index.html) · [Portfolio case study](https://github.com/mdimtiaz2651-prog/portfolio)
+
 DevPulse is a front-end product demo built with Vue 3 and Vite. It gives an engineering team a single place to watch endpoint health, run an incident timeline and publish the status page customers actually read — without a dashboard full of noise.
 
 ![DevPulse overview](docs/overview.png)

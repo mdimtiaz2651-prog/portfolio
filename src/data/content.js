@@ -1,7 +1,7 @@
 export const profile = {
   name: 'Md. Imtiaz',
   initials: 'MI',
-  photo: '/imtiaz-portrait.webp',
+  photo: 'imtiaz-portrait.webp',
   role: 'Full-stack developer',
   location: 'Dhaka, Bangladesh',
   email: 'developerimtiaz75@gmail.com',

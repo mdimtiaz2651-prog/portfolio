@@ -1,13 +1,51 @@
-# Md. Imtiaz — portfolio
+# Md. Imtiaz — Portfolio
 
-A single-page portfolio for Md. Imtiaz, a full-stack Laravel / Vue developer. It is built with Vue 3 and Vite, with hand-written CSS and no UI framework, template, or page builder. The visual direction is a premium white-and-blue editorial system: Instrument Serif display type, Manrope body copy, cobalt accents, and a portrait-led hero.
+A hand-built portfolio for Md. Imtiaz, a full-stack developer working with **Laravel, PHP, Vue and MySQL**. The site is a Vue 3 + Vite single-page application with hand-written CSS, real project screenshots, accessible case-study dialogs and a deliberately restrained white-and-cobalt visual system.
 
-The four case studies are real projects:
+**Live site:** https://mdimtiaz2651-prog.github.io/portfolio/  
+**GitHub:** https://github.com/mdimtiaz2651-prog
 
-- **Lumen Store** — Laravel 12 API + Vue 3 storefront with OTP authentication, cart, wishlist, checkout, and demo payment.
-- **PhD Research Tracker** — Laravel 12 API + Vue 3 client with role-scoped visibility between supervisors and researchers.
-- **Vela** — Vue 3 + Vite revenue-intelligence SaaS workspace with dashboard, accounts, pipeline, billing, automations, and demo data.
-- **Nexdi Team** — private workforce-management platform spanning a Flutter app, PHP 8 REST API, MySQL database, and admin panel.
+| Home | DevPulse case study |
+| --- | --- |
+| ![Portfolio home](docs/preview-home.png) | ![DevPulse case study](docs/preview-devpulse.png) |
+
+| Mobile |
+| --- |
+| <img src="docs/preview-mobile.png" alt="Portfolio on a 390px viewport" width="260" /> |
+
+## Selected work
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **Lumen Store** | Passwordless ecommerce: catalogue, cart, wishlist, checkout, demo payment and order history. | Laravel 12, Vue 3, MySQL, Sanctum |
+| **Fieldnotes** | PhD research tracker with transitive supervisor visibility, OTP auth and a Vue client. | Laravel 12, Vue 3, MySQL, PHPUnit |
+| **Vela** | Revenue-intelligence workspace with dashboard, pipeline, billing and automations. | Vue 3, Vite, SVG, CSS |
+| **Nexdi Team** | Private workforce operations platform spanning Flutter, PHP and an admin panel. | Flutter, PHP 8, MySQL |
+| **DevPulse** | API monitoring, incident response and a public status page sharing one calm state. | Vue 3, Vite, SVG, CSS |
+
+- **Lumen Store source:** https://github.com/mdimtiaz2651-prog/assignment/tree/main
+- **Fieldnotes source:** https://github.com/mdimtiaz2651-prog/assignment/tree/phd-tracker
+- **DevPulse source:** https://github.com/mdimtiaz2651-prog/portfolio/tree/devpulse
+- **Vela source:** https://github.com/mdimtiaz2651-prog/portfolio/tree/vela-saas
+
+## What is in the build
+
+- Five project case studies with problem, approach, stack, metrics and source links.
+- A dark/light product visual for each project, built from real screenshots and CSS.
+- Hash-based section navigation, scroll reveals, a mobile menu, and a keyboard-accessible dialog.
+- SEO metadata, Open Graph/Twitter cards, JSON-LD, a web manifest, sitemap and robots file.
+- Reduced-motion support, visible focus styles, skip link and lazy-loaded imagery.
+- A static DevPulse demo served at `/devpulse/` inside the portfolio.
+
+## Stack
+
+| Layer | Choice |
+| --- | --- |
+| UI | Vue 3, Vite |
+| Styling | Hand-written CSS, custom properties, no UI framework |
+| Type | Instrument Serif, Manrope, IBM Plex Mono |
+| Data | Static content module in `src/data/content.js` |
+| Hosting | GitHub Pages (`gh-pages` branch) |
 
 ## Run locally
 
@@ -16,13 +54,25 @@ npm install
 npm run dev
 ```
 
-Vite prints a local URL, normally `http://localhost:5173`.
-
-Production build:
+Vite serves the site at `http://localhost:5173`.
 
 ```bash
 npm run build
 npm run preview
+```
+
+## Deploy to GitHub Pages
+
+The production bundle uses the repository subpath when `GITHUB_PAGES=true`:
+
+```bash
+GITHUB_PAGES=true npm run build
+```
+
+The generated `dist/` is published from the `gh-pages` branch at:
+
+```
+https://mdimtiaz2651-prog.github.io/portfolio/
 ```
 
 ## Structure
@@ -30,81 +80,51 @@ npm run preview
 ```text
 src/
   App.vue                  page composition and reveal observer
-  data/content.js          all editable copy, projects, stack, notes, profile
-  style.css                design tokens, layout, components, responsive rules
+  data/content.js          profile, projects, stack, notes and timeline copy
+  style.css                tokens, layout, components and responsive rules
   components/
-    SiteHeader.vue         fixed navigation + mobile menu
+    SiteHeader.vue         fixed navigation and mobile menu
     HeroSection.vue        opening statement, portrait and hero stats
-    MarqueeStrip.vue        moving technology strip
     WorkSection.vue        selected work and case-study triggers
-    ProjectVisual.vue      CSS/HTML product mockups
-    StackSection.vue       stack rows and code card
+    ProjectVisual.vue      product mockups built from screenshots and CSS
+    StackSection.vue       stack rows and code sample
     NotesSection.vue       expandable field notes
-    AboutSection.vue       bio, profile card, timeline
+    AboutSection.vue       bio, profile card and timeline
     ContactSection.vue     direct links and mailto enquiry form
-    SiteFooter.vue         footer and Dhaka clock
     CaseStudyModal.vue     accessible case-study dialog
 public/
-  imtiaz-portrait.png      source portrait
   imtiaz-portrait.webp     optimised portrait used by the page
   imtiaz-portrait.jpg      social preview image
-  work/                    project screenshots used by the visuals
+  work/                    project screenshots
+  devpulse/                static DevPulse demo
   favicon.svg
+  site.webmanifest
+  sitemap.xml
+docs/                      README screenshots
 ```
 
-## Where to edit content
+## Edit content
 
 Most copy lives in `src/data/content.js`:
 
-- `profile` — name, initials, photo path, role, location, email, GitHub, LinkedIn, availability.
-- `stats` — the three numbers at the bottom of the hero.
-- `projects` — case-study cards, metrics, stack, links, and narrative.
-- `stackGroups` — the Backend / Frontend / Quality rows.
-- `notes` — the expandable field notes.
-- `principles` and `timeline` — the About section.
-- `codeSample` — the PHP snippet in the stack section.
+- `profile` — name, initials, photo, role, location, email, GitHub, LinkedIn and availability.
+- `stats` — the three hero figures.
+- `projects` — cards, metrics, stack, links, problem and approach.
+- `stackGroups` — backend, frontend and quality rows.
+- `notes` — expandable field notes.
+- `principles`, `timeline` and `codeSample` — About and Stack sections.
 
-Design tokens (colour, type, spacing, easing) are at the top of `src/style.css` under `:root`.
+Design tokens are at the top of `src/style.css` under `:root`. Project screenshots live in `public/work/`.
 
-Project screenshots are in `public/work/`. Replace them with new screenshots at the same paths to refresh the mockups.
+## Accessibility and performance
 
-## What is still placeholder
+- Skip link, visible focus and semantic landmarks.
+- Keyboard-operable menu and dialog; `Escape` closes both.
+- `aria-expanded`, `aria-controls`, `aria-modal` and labelled dialogs.
+- `prefers-reduced-motion` disables reveal and marquee animation.
+- Lazy images and async decoding.
+- Checked at 320, 390, 768 and 1440 px with no horizontal scroll.
 
-The following are intelligent placeholders and should be replaced with real details before publishing:
+## License
 
-- LinkedIn: `https://www.linkedin.com/in/mdimtiaz`.
-- Some timeline entries and metrics are illustrative.
-- The contact form opens the visitor's email client. It does not post to a backend.
-- No CV file is linked yet.
-
-## Information needed from the owner
-
-To make this a final, personal portfolio, send:
-
-1. **Identity** — full name, preferred display name, initials, professional title, city/country, timezone.
-2. **Contact** — real email, phone (optional), GitHub URL, LinkedIn URL, X/Twitter or blog (optional).
-3. **Positioning** — one-line pitch, 2–3 sentence bio, availability status (full-time / freelance / open to contract), and the roles you want.
-4. **Photo or brand** — a headshot or preferred initials/logo. The current build uses `public/imtiaz-portrait.webp`.
-5. **CV** — a PDF to link from the header and hero.
-6. **Experience** — companies, roles, dates, one measurable outcome per role.
-7. **Education** — degree, institution, year, thesis or notable coursework (optional).
-8. **Projects** — for each project: name, one-line summary, problem, what you built, stack, your role, live URL, repository URL, and 1–3 metrics.
-9. **Testimonials** — 1–2 short quotes with name, role, and company (optional).
-10. **Domain** — where it will be deployed, so canonical URLs and `og:image` can be absolute.
-
-Anything not supplied stays as the current placeholder and is clearly listed above.
-
-## Deploy
-
-The output is a static bundle in `dist/`. It works on Netlify, Vercel, Cloudflare Pages, GitHub Pages, or any static host.
-
-For GitHub Pages, set the Vite `base` option to the repository path, then deploy `dist/`.
-
-## Accessibility and behaviour
-
-- Skip link and visible focus styles.
-- Keyboard-operable menu and case-study dialog (`Escape` closes both).
-- `aria-expanded`, `aria-controls`, `aria-modal`, and labelled dialog.
-- `prefers-reduced-motion` disables the reveal and marquee animation.
-- Images use `loading="lazy"` and `decoding="async"`.
-- The layout is checked at 320, 390, 768, and 1440 px; no horizontal scroll.
+MIT — see [LICENSE](LICENSE).

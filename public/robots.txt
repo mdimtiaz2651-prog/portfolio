@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://mdimtiaz2651-prog.github.io/portfolio/sitemap.xml

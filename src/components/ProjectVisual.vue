@@ -27,21 +27,21 @@ const rows = [
       <div class="lumen-stage">
         <img
           class="lumen-shot lumen-shot--main"
-          src="/work/lumen-home.png"
+          :src="'work/lumen-home.png'"
           alt="Lumen Store home page"
           loading="lazy"
           decoding="async"
         />
         <img
           class="lumen-shot lumen-shot--product"
-          src="/work/lumen-product.png"
+          :src="'work/lumen-product.png'"
           alt="Lumen Store product page"
           loading="lazy"
           decoding="async"
         />
         <img
           class="lumen-shot lumen-shot--cart"
-          src="/work/lumen-cart.png"
+          :src="'work/lumen-cart.png'"
           alt="Lumen Store cart page"
           loading="lazy"
           decoding="async"
@@ -66,7 +66,7 @@ const rows = [
       <div class="vela-stage">
         <img
           class="vela-shot"
-          src="/work/vela-dashboard.png"
+          :src="'work/vela-dashboard.png'"
           alt="Vela revenue intelligence dashboard"
           loading="lazy"
           decoding="async"
@@ -133,7 +133,7 @@ const rows = [
       <div class="devpulse-stage">
         <img
           class="devpulse-shot"
-          src="/work/devpulse-dashboard.png"
+          :src="'work/devpulse-dashboard.png'"
           alt="DevPulse API monitoring operations console"
           loading="lazy"
           decoding="async"

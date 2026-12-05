@@ -14,5 +14,16 @@
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.2.1",
     "vite": "^6.4.6"
+  },
+  "description": "API monitoring, incident response and a public status page in one calm Vue 3 operations console.",
+  "homepage": "https://mdimtiaz2651-prog.github.io/portfolio/devpulse/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mdimtiaz2651-prog/portfolio.git",
+    "directory": "devpulse"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
   }
 }

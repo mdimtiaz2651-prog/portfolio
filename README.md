@@ -5,6 +5,11 @@ A hand-built portfolio for Md. Imtiaz, a full-stack developer working with **Lar
 **Live site:** https://mdimtiaz2651-prog.github.io/portfolio/  
 **GitHub:** https://github.com/mdimtiaz2651-prog
 
+![Release](https://img.shields.io/github/v/release/mdimtiaz2651-prog/portfolio?label=release&style=flat-square)
+![GitHub Pages](https://img.shields.io/badge/live-GitHub%20Pages-2ea44f?style=flat-square)
+![Vue 3](https://img.shields.io/badge/Vue-3-42B883?style=flat-square&logo=vue.js&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=flat-square&logo=vite&logoColor=white)
+
 | Home | DevPulse case study |
 | --- | --- |
 | ![Portfolio home](docs/preview-home.png) | ![DevPulse case study](docs/preview-devpulse.png) |

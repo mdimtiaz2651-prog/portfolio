@@ -31,4 +31,4 @@ The static portfolio is built into the `gh-pages` branch by:
 GITHUB_PAGES=true npm run build
 ```
 
-Then enable **Settings → Pages → Deploy from a branch → `gh-pages` → `/ (root)`**.
+Pages is already enabled with **Deploy from a branch → `gh-pages` → `/ (root)`**. The live URL is https://mdimtiaz2651-prog.github.io/portfolio/
